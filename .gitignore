@@ -1,0 +1,11 @@
+# Secrets
+*.key
+*.pem
+*.env
+.env*
+secrets/
+*.age
+
+# Sonstiges
+.DS_Store
+*.swp
